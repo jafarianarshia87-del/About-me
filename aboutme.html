@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(-45deg, #1e3c72, #7b2ff7, #ff416c, #ff4b2b);
+      background-size: 400% 400%;
+      animation: gradientMove 10s ease infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      color: #fff;
+      box-sizing: border-box;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .box {
+      position: relative;
+      width: 100%;
+      max-width: 700px;
+      padding: 30px 25px;
+      background-color: rgba(0, 0, 0, 0.6);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+      color: #fff;
+      border-radius: 10px;
+    }
+
+    .box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 1px solid white;
+      box-sizing: border-box;
+      animation: borderPulse 2s infinite ease-in-out;
+      pointer-events: none;
+      border-radius: 10px;
+    }
+
+    @keyframes borderPulse {
+      0% { opacity: 0.3; }
+      50% { opacity: 1; }
+      100% { opacity: 0.3; }
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #fff;
+      padding-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .highlight {
+      color: #ffd700;
+      font-weight: bold;
+    }
+
+    a {
+      display: block;
+      margin-top: 15px;
+      color: #ffd700;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      p, a {
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+
+      .box {
+        padding: 20px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1>About Me</h1>
+
+    <p>
+      My name is <span class="highlight">Arshia</span>. I am <span class="highlight">16 years old</span>.  
+      I live in Pardis city, and currently studying <span class="highlight">Biology</span>.  
+      I love sports like <span class="highlight">wrestling</span> & <span class="highlight">MMA</span>, and I play football too.
+    </p>
+
+    <p>
+      I work with computers and know  
+      <span class="highlight">HTML</span>, <span class="highlight">CSS</span>, <span class="highlight">JavaScript</span>, and <span class="highlight">Python</span>.
+    </p>
+
+    <p>
+      My goal is to become a <span class="highlight">doctor</span>.  
+      I am motivated, disciplined, and ready to grow in life.
+    </p>
+
+    <p style="font-style: italic; color: black;">you can find me By @ID_Cindigo</p>
+
+    <a href="mailto:jafarianarshia80@gmail.com" target="_blank">It’s My Email {click}</a>
+  </div>
+</body>
+</html>
